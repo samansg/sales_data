@@ -1,0 +1,669 @@
+Date,Item,Sales Rep,Quantity,Price,Commission
+2025-02-26,Printer,Stacey,11,80,1%
+2025-02-27,White Board,Bob,7,40,5%
+2025-02-23,Office Chair,Mark,12,230,3%
+2025-02-27,Office Chair,Stacey,16,230,11%
+2025-02-05,Smart Sensor X90,Stacey,6,40,7%
+2025-02-25,Printer,Mark,2,80,4%
+2025-02-03,Printer,Bob,22,80,9%
+2025-02-01,White Board,Mark,15,40,4%
+2025-02-04,Office Chair,John,16,230,7%
+2025-02-25,Office Chair,Laura,5,230,1%
+2025-02-20,Smart Sensor X90,Laura,6,230,5%
+2025-02-02,Diary,H. Gunaratne,6,16,1%
+2025-02-26,White Board,Mark,15,40,2%
+2025-02-05,White Board,John,18,40,11%
+2025-02-03,White Board,Mark,15,40,2%
+2025-02-28,Diary,John,7,16,12%
+2025-02-09,Projector,Bob,18,150,12%
+2025-02-20,Diary,Laura,12,16,11%
+2025-02-06,Printer,Mark,14,80,11%
+2025-02-18,White Board,Bob,20,40,5%
+2025-02-06,Diary,Laura,14,16,1%
+2025-02-19,Projector,Laura,18,150,6%
+2025-02-28,Precision Loadcell L7,Laura,6,16,6%
+2025-02-12,Printer,Stacey,11,80,1%
+2025-02-25,Projector,John,8,150,9%
+2025-02-11,Projector,Bob,17,150,2%
+2025-02-02,Printer,John,20,80,1%
+2025-02-15,IoT Gateway G3,Laura,2,230,9%
+2025-02-12,Printer,John,14,80,8%
+2025-02-12,Printer,John,20,80,1%
+2025-02-09,Diary,Laura,6,16,7%
+2025-02-21,Office Chair,R. Dissanayake,12,230,6%
+2025-02-24,White Board,Laura,13,40,2%
+2025-02-02,Projector,John,9,150,10%
+2025-02-22,White Board,Bob,18,40,6%
+2025-02-03,Projector,Stacey,3,150,1%
+2025-02-12,Printer,Stacey,16,80,5%
+2025-02-28,Projector,Mark,10,150,1%
+2025-02-26,Smart Sensor X90,John,4,150,6%
+2025-02-16,Projector,N. Abeysekara,6,150,3%
+2025-02-21,Precision Loadcell L7,John,16,230,7%
+2025-02-28,Office Chair,Laura,7,230,1%
+2025-02-24,Diary,Laura,17,16,5%
+2025-02-26,Thermo Probe T12,Mark,4,40,6%
+2025-02-01,Diary,Laura,17,16,5%
+2025-02-21,Thermo Probe T12,Bob,11,150,9%
+2025-02-03,Printer,Laura,23,80,5%
+2025-02-20,Projector,Bob,13,150,11%
+2025-02-02,Smart Sensor X90,Stacey,17,80,5%
+2025-02-09,Projector,Mark,13,150,2%
+2025-02-19,White Board,Bob,17,40,2%
+2025-02-15,Office Chair,Laura,20,230,6%
+2025-02-18,Thermo Probe T12,Bob,6,80,9%
+2025-02-26,Office Chair,Bob,2,230,8%
+2025-02-11,Diary,John,21,16,9%
+2025-02-25,Projector,John,17,150,12%
+2025-02-23,IoT Gateway G3,Laura,17,16,5%
+2025-02-16,Thermo Probe T12,Laura,2,40,3%
+2025-02-22,Printer,Stacey,10,80,10%
+2025-02-17,White Board,Stacey,18,40,6%
+2025-02-05,White Board,John,18,40,11%
+2025-02-12,Printer,Bob,22,80,9%
+2025-02-11,Projector,Stacey,3,150,1%
+2025-02-15,Diary,Bob,13,16,7%
+2025-02-27,Printer,John,16,80,3%
+2025-02-03,Printer,Bob,16,80,9%
+2025-02-01,Projector,N. Abeysekara,4,150,5%
+2025-02-20,White Board,Stacey,9,40,6%
+2025-02-16,Office Chair,Mark,7,230,5%
+2025-02-02,Printer,H. Gunaratne,6,80,9%
+2025-02-02,Printer,Stacey,4,80,11%
+2025-02-03,White Board,Bob,20,40,3%
+2025-02-08,Office Chair,R. Dissanayake,16,230,11%
+2025-02-24,Office Chair,John,3,230,11%
+2025-02-28,Office Chair,Stacey,8,230,5%
+2025-02-15,Diary,Stacey,14,16,12%
+2025-02-07,Diary,Laura,12,16,11%
+2025-02-06,Diary,Mark,7,16,8%
+2025-02-09,Printer,Bob,17,80,7%
+2025-02-20,Projector,Mark,16,150,8%
+2025-02-28,Thermo Probe T12,Laura,10,230,2%
+2025-02-01,Printer,Laura,7,80,5%
+2025-02-08,Printer,Bob,22,80,11%
+2025-02-23,Diary,Bob,22,16,12%
+2025-02-23,Printer,R. Dissanayake,4,80,11%
+2025-02-03,Office Chair,Laura,10,230,2%
+2025-02-04,White Board,R. Dissanayake,18,40,6%
+2025-02-26,Office Chair,Bob,20,230,11%
+2025-02-25,Printer,Stacey,23,80,11%
+2025-02-15,Printer,Mark,5,80,7%
+2025-02-06,Diary,Bob,14,16,6%
+2025-02-15,Office Chair,Stacey,7,230,6%
+2025-02-21,Projector,R. Dissanayake,13,150,2%
+2025-02-03,Projector,John,11,150,5%
+2025-02-25,Printer,Mark,2,80,4%
+2025-02-21,IoT Gateway G3,Bob,13,16,7%
+2025-02-21,Projector,Stacey,3,150,1%
+2025-02-14,Printer,Bob,22,80,9%
+2025-02-20,Smart Sensor X90,Stacey,11,80,1%
+2025-02-14,White Board,Laura,20,40,1%
+2025-02-04,Smart Sensor X90,R. Dissanayake,16,40,11%
+2025-02-12,White Board,N. Abeysekara,6,40,7%
+2025-02-17,Projector,N. Abeysekara,6,150,3%
+2025-02-07,IoT Gateway G3,Bob,13,230,6%
+2025-02-09,Diary,Stacey,10,16,4%
+2025-02-03,IoT Gateway G3,Bob,23,40,5%
+2025-02-28,Printer,Mark,21,80,4%
+2025-02-13,White Board,Mark,7,40,1%
+2025-02-15,Office Chair,Mark,14,230,5%
+2025-02-18,IoT Gateway G3,Mark,14,230,5%
+2025-02-19,Office Chair,N. Abeysekara,11,230,10%
+2025-02-01,White Board,Stacey,9,40,6%
+2025-02-06,Printer,Bob,22,80,11%
+2025-02-27,Printer,Laura,5,80,9%
+2025-02-27,Printer,Mark,2,80,4%
+2025-02-23,White Board,Laura,11,40,5%
+2025-02-27,Printer,Bob,21,80,9%
+2025-02-27,Printer,Mark,14,80,6%
+2025-02-02,Office Chair,Stacey,2,230,9%
+2025-02-24,Diary,Mark,5,16,11%
+2025-02-14,Thermo Probe T12,Bob,2,16,4%
+2025-02-06,Diary,John,22,16,1%
+2025-02-14,Projector,Bob,17,150,2%
+2025-02-04,Projector,John,20,150,3%
+2025-02-21,Diary,Mark,4,16,7%
+2025-02-08,White Board,Bob,20,40,7%
+2025-02-03,IoT Gateway G3,Mark,16,150,8%
+2025-02-19,White Board,John,18,40,6%
+2025-02-14,White Board,Stacey,22,40,1%
+2025-02-27,White Board,Mark,8,40,9%
+2025-02-20,Office Chair,Mark,7,230,1%
+2025-02-17,Office Chair,John,9,230,7%
+2025-02-25,Projector,Bob,13,150,11%
+2025-02-08,Projector,Laura,11,150,5%
+2025-02-24,Printer,Mark,2,80,7%
+2025-02-14,Precision Loadcell L7,Bob,17,230,11%
+2025-02-26,Projector,Stacey,22,150,5%
+2025-02-06,Diary,John,20,16,11%
+2025-02-23,Thermo Probe T12,Bob,17,16,10%
+2025-02-22,Printer,Laura,14,80,10%
+2025-02-16,White Board,Bob,3,40,3%
+2025-02-25,White Board,Stacey,6,40,7%
+2025-02-19,White Board,Bob,20,40,5%
+2025-02-14,Printer,Laura,6,80,1%
+2025-02-19,White Board,Stacey,15,40,3%
+2025-02-03,White Board,Stacey,11,40,6%
+2025-02-10,Office Chair,Laura,12,230,3%
+2025-02-19,Smart Sensor X90,Mark,21,16,2%
+2025-02-09,Diary,John,7,16,12%
+2025-02-28,Printer,Mark,14,80,11%
+2025-02-20,White Board,Laura,11,40,12%
+2025-02-13,Projector,Laura,18,150,6%
+2025-02-07,Projector,Stacey,20,150,10%
+2025-02-14,Projector,Stacey,20,150,10%
+2025-02-09,Diary,H. Gunaratne,20,16,1%
+2025-02-27,White Board,John,15,40,6%
+2025-02-28,Office Chair,Mark,7,230,8%
+2025-02-23,White Board,Stacey,18,40,6%
+2025-02-25,Office Chair,Bob,3,230,10%
+2025-02-28,Projector,Bob,7,150,3%
+2025-02-19,Diary,Bob,17,16,8%
+2025-02-15,Projector,Bob,11,150,9%
+2025-02-20,Printer,John,20,80,1%
+2025-02-14,Diary,Stacey,22,16,3%
+2025-02-24,Projector,Mark,22,150,2%
+2025-02-06,Diary,Bob,11,16,12%
+2025-02-21,Diary,John,21,16,9%
+2025-02-04,Projector,Stacey,15,150,5%
+2025-02-08,Printer,Bob,9,80,2%
+2025-02-17,Diary,Bob,17,16,8%
+2025-02-09,White Board,Mark,15,40,2%
+2025-02-01,Smart Sensor X90,Stacey,14,80,5%
+2025-02-24,Smart Sensor X90,Stacey,20,150,10%
+2025-02-20,Printer,Mark,5,80,7%
+2025-02-25,White Board,Bob,11,40,5%
+2025-02-14,Printer,Laura,23,80,5%
+2025-02-11,Thermo Probe T12,Mark,15,40,4%
+2025-02-21,Printer,Stacey,11,80,1%
+2025-02-03,Diary,R. Dissanayake,3,16,3%
+2025-02-09,Precision Loadcell L7,Mark,19,230,11%
+2025-02-27,White Board,John,23,40,7%
+2025-02-14,Projector,Stacey,22,150,5%
+2025-02-09,Printer,Bob,9,80,6%
+2025-02-04,Diary,Bob,19,16,2%
+2025-02-27,Projector,Mark,10,150,1%
+2025-02-04,Printer,Bob,6,80,9%
+2025-02-28,IoT Gateway G3,Laura,12,16,3%
+2025-02-08,White Board,Stacey,6,40,7%
+2025-02-02,Projector,H. Gunaratne,11,150,9%
+2025-02-09,White Board,Stacey,6,40,7%
+2025-02-14,Projector,Mark,23,150,11%
+2025-02-22,Printer,Stacey,22,80,3%
+2025-02-09,Projector,Stacey,6,150,3%
+2025-02-24,Projector,John,20,150,3%
+2025-02-23,Projector,Laura,20,150,12%
+2025-02-16,Office Chair,Laura,5,230,10%
+2025-02-17,Diary,Mark,22,16,1%
+2025-02-16,IoT Gateway G3,R. Dissanayake,23,150,10%
+2025-02-12,Projector,N. Abeysekara,7,150,5%
+2025-02-03,Printer,Bob,16,80,9%
+2025-02-11,Projector,H. Gunaratne,17,150,2%
+2025-02-14,Printer,N. Abeysekara,20,80,1%
+2025-02-18,Smart Sensor X90,Laura,6,80,1%
+2025-02-21,Office Chair,Laura,15,230,4%
+2025-02-21,Printer,John,17,80,9%
+2025-02-05,Diary,Laura,6,16,7%
+2025-02-16,Printer,Bob,9,80,7%
+2025-02-20,Projector,R. Dissanayake,22,150,9%
+2025-02-05,Smart Sensor X90,Mark,21,16,2%
+2025-02-03,White Board,Stacey,11,40,6%
+2025-02-12,White Board,Laura,2,40,3%
+2025-02-01,White Board,Mark,15,40,2%
+2025-02-21,Projector,R. Dissanayake,6,150,3%
+2025-02-09,Thermo Probe T12,John,6,80,7%
+2025-02-09,White Board,John,9,40,1%
+2025-02-04,Office Chair,Bob,22,230,10%
+2025-02-03,Projector,Bob,15,150,7%
+2025-02-17,Office Chair,Mark,9,230,3%
+2025-02-02,White Board,John,9,40,1%
+2025-02-24,Printer,Bob,9,80,2%
+2025-02-01,Precision Loadcell L7,Bob,7,40,4%
+2025-02-08,Printer,Laura,10,80,11%
+2025-02-13,Office Chair,Stacey,2,230,8%
+2025-02-23,White Board,Stacey,13,40,9%
+2025-02-15,Printer,Stacey,11,80,1%
+2025-02-08,Office Chair,Mark,7,230,8%
+2025-02-12,IoT Gateway G3,Laura,6,16,6%
+2025-02-22,Printer,Stacey,7,80,2%
+2025-02-12,White Board,Stacey,4,40,5%
+2025-02-14,Office Chair,Laura,15,230,11%
+2025-02-15,Office Chair,John,16,230,7%
+2025-02-15,Diary,Laura,12,16,3%
+2025-02-09,White Board,Stacey,7,40,11%
+2025-02-19,Thermo Probe T12,Laura,6,40,6%
+2025-02-26,White Board,Laura,4,40,10%
+2025-02-20,Projector,R. Dissanayake,13,150,5%
+2025-02-22,Diary,Bob,3,16,3%
+2025-02-08,Diary,Bob,23,16,1%
+2025-02-21,Printer,N. Abeysekara,21,80,9%
+2025-02-19,Diary,John,22,16,1%
+2025-02-06,Diary,Bob,3,16,6%
+2025-02-20,Diary,R. Dissanayake,12,16,11%
+2025-02-25,Printer,Bob,16,80,5%
+2025-02-19,Projector,Laura,2,150,2%
+2025-02-04,Office Chair,Bob,2,230,8%
+2025-02-23,White Board,Bob,16,40,9%
+2025-02-07,Office Chair,Mark,14,230,5%
+2025-02-28,Office Chair,N. Abeysekara,7,230,8%
+2025-02-28,Projector,Laura,15,150,5%
+2025-02-04,Printer,Stacey,8,80,6%
+2025-02-22,Projector,Stacey,7,150,5%
+2025-02-12,Printer,H. Gunaratne,5,80,9%
+2025-02-13,Diary,Bob,3,16,6%
+2025-02-03,IoT Gateway G3,R. Dissanayake,4,40,12%
+2025-02-22,White Board,Stacey,18,40,6%
+2025-02-12,Smart Sensor X90,Stacey,11,80,1%
+2025-02-02,Projector,Stacey,15,150,8%
+2025-02-24,Projector,Stacey,6,150,3%
+2025-02-02,Diary,John,4,16,12%
+2025-02-27,Diary,John,12,16,11%
+2025-02-23,Printer,Laura,10,80,11%
+2025-02-09,Diary,Stacey,7,16,8%
+2025-02-01,Printer,Bob,6,80,9%
+2025-02-08,White Board,Laura,13,40,2%
+2025-02-23,IoT Gateway G3,Laura,6,16,1%
+2025-02-06,Office Chair,R. Dissanayake,20,230,6%
+2025-02-06,Projector,Bob,23,150,8%
+2025-02-22,Printer,R. Dissanayake,20,80,1%
+2025-02-25,Printer,Mark,13,80,6%
+2025-02-18,White Board,Bob,4,40,9%
+2025-02-17,Precision Loadcell L7,H. Gunaratne,22,80,9%
+2025-02-12,Projector,John,5,150,11%
+2025-02-06,White Board,Stacey,15,40,3%
+2025-02-26,Diary,Mark,7,16,8%
+2025-02-27,Precision Loadcell L7,Stacey,9,150,2%
+2025-02-08,Diary,John,22,16,6%
+2025-02-19,Diary,Bob,14,16,6%
+2025-02-28,Printer,Mark,9,80,3%
+2025-02-10,Printer,Stacey,16,80,10%
+2025-02-01,Office Chair,Mark,19,230,11%
+2025-02-25,Printer,Mark,10,80,11%
+2025-02-13,Projector,Laura,18,150,6%
+2025-02-17,White Board,Laura,2,40,3%
+2025-02-03,Diary,Bob,2,16,4%
+2025-02-08,Diary,John,21,16,9%
+2025-02-14,White Board,Bob,20,40,10%
+2025-02-03,Diary,Stacey,10,16,4%
+2025-02-16,Printer,Laura,7,80,5%
+2025-02-13,Diary,Laura,12,16,11%
+2025-02-20,Projector,Mark,23,150,11%
+2025-02-24,Smart Sensor X90,Bob,21,80,9%
+2025-02-17,Office Chair,John,5,230,10%
+2025-02-13,Projector,Mark,23,150,11%
+2025-02-06,Office Chair,Mark,19,230,11%
+2025-02-17,Office Chair,Mark,15,230,9%
+2025-02-14,Printer,Laura,16,80,4%
+2025-02-17,Printer,Stacey,16,80,5%
+2025-02-08,White Board,Bob,20,40,5%
+2025-02-11,White Board,John,22,40,2%
+2025-02-20,Office Chair,Mark,12,230,3%
+2025-02-28,Projector,Mark,23,150,11%
+2025-02-01,Printer,Mark,15,80,12%
+2025-02-26,Printer,Stacey,11,80,1%
+2025-02-07,Printer,R. Dissanayake,9,80,4%
+2025-02-21,White Board,Laura,11,40,5%
+2025-02-21,Projector,N. Abeysekara,6,150,3%
+2025-02-17,White Board,John,23,40,3%
+2025-02-10,Diary,Laura,14,16,1%
+2025-02-11,Office Chair,Laura,6,230,5%
+2025-02-22,Printer,Mark,5,80,7%
+2025-02-09,Office Chair,N. Abeysekara,19,230,11%
+2025-02-09,Precision Loadcell L7,R. Dissanayake,7,150,3%
+2025-02-24,Precision Loadcell L7,Stacey,22,150,5%
+2025-02-05,Diary,Laura,23,16,11%
+2025-02-17,White Board,Stacey,15,40,3%
+2025-02-09,Projector,John,4,150,6%
+2025-02-17,Projector,R. Dissanayake,9,150,2%
+2025-02-24,Office Chair,Mark,7,230,8%
+2025-02-21,Diary,John,7,16,8%
+2025-02-19,Diary,Bob,23,16,1%
+2025-02-27,Printer,John,7,80,2%
+2025-02-07,Thermo Probe T12,Laura,12,16,11%
+2025-02-23,Printer,Mark,14,80,11%
+2025-02-09,IoT Gateway G3,Laura,15,150,5%
+2025-02-07,White Board,Mark,15,40,4%
+2025-02-13,White Board,H. Gunaratne,23,40,4%
+2025-02-11,Smart Sensor X90,Laura,16,80,4%
+2025-02-14,Printer,Stacey,14,80,5%
+2025-02-19,White Board,H. Gunaratne,7,40,7%
+2025-02-11,White Board,Bob,18,40,6%
+2025-02-13,Office Chair,John,11,230,2%
+2025-02-14,Smart Sensor X90,Laura,11,150,5%
+2025-02-13,Diary,Laura,14,16,1%
+2025-02-01,Projector,John,17,150,12%
+2025-02-08,Office Chair,John,11,230,2%
+2025-02-12,Office Chair,Stacey,3,230,1%
+2025-02-19,Projector,John,4,150,10%
+2025-02-12,White Board,H. Gunaratne,20,40,1%
+2025-02-08,Diary,Stacey,10,16,4%
+2025-02-08,Printer,Bob,17,80,7%
+2025-02-21,Office Chair,Stacey,7,230,6%
+2025-02-13,Printer,Stacey,23,80,11%
+2025-02-12,Printer,Bob,13,80,5%
+2025-02-16,Diary,Laura,12,16,3%
+2025-02-01,Printer,Bob,22,80,9%
+2025-02-13,Office Chair,Laura,2,230,9%
+2025-02-26,Printer,Stacey,11,80,1%
+2025-02-07,White Board,Bob,21,40,1%
+2025-02-28,Smart Sensor X90,Stacey,17,80,5%
+2025-02-26,White Board,Stacey,4,40,5%
+2025-02-05,Projector,Laura,22,150,4%
+2025-02-08,Smart Sensor X90,Laura,12,16,11%
+2025-02-25,Smart Sensor X90,R. Dissanayake,16,40,11%
+2025-02-27,Office Chair,Mark,11,230,10%
+2025-02-14,Printer,John,20,80,1%
+2025-02-23,Printer,Laura,23,80,5%
+2025-02-13,Printer,John,20,80,1%
+2025-02-15,Diary,H. Gunaratne,22,16,1%
+2025-02-23,Projector,John,4,150,10%
+2025-02-17,Diary,Stacey,10,16,1%
+2025-02-15,Printer,Laura,23,80,5%
+2025-02-20,Diary,John,11,16,9%
+2025-02-18,Diary,John,11,16,9%
+2025-02-18,White Board,Laura,20,40,1%
+2025-02-02,White Board,H. Gunaratne,18,40,8%
+2025-02-04,Printer,Stacey,7,80,2%
+2025-02-01,Printer,John,12,80,4%
+2025-02-04,White Board,Bob,7,40,4%
+2025-02-18,Office Chair,John,3,230,11%
+2025-02-05,Printer,Laura,10,80,8%
+2025-02-19,White Board,John,23,40,3%
+2025-02-15,Printer,Mark,2,80,4%
+2025-02-28,Diary,Laura,11,16,4%
+2025-02-08,Diary,Mark,22,16,4%
+2025-02-20,Office Chair,Bob,13,230,6%
+2025-02-17,Printer,Laura,10,80,8%
+2025-02-01,Diary,Mark,22,16,4%
+2025-02-12,Precision Loadcell L7,John,9,230,7%
+2025-02-26,Thermo Probe T12,John,21,16,9%
+2025-02-19,Printer,Mark,10,80,11%
+2025-02-15,Printer,Mark,15,80,12%
+2025-02-09,White Board,Bob,7,40,12%
+2025-02-07,White Board,Bob,4,40,9%
+2025-02-02,Projector,Laura,18,150,6%
+2025-02-09,Printer,Bob,16,80,9%
+2025-02-10,Diary,Mark,7,16,8%
+2025-02-02,Printer,Mark,2,80,4%
+2025-02-19,White Board,John,9,40,1%
+2025-02-11,White Board,John,19,40,4%
+2025-02-13,Projector,Bob,7,150,2%
+2025-02-10,Printer,Laura,23,80,5%
+2025-02-14,Office Chair,Mark,11,230,10%
+2025-02-18,White Board,Bob,23,40,4%
+2025-02-19,Smart Sensor X90,Stacey,7,80,2%
+2025-02-22,Printer,Laura,10,80,8%
+2025-02-09,Diary,Mark,5,16,11%
+2025-02-25,Thermo Probe T12,Laura,4,40,6%
+2025-02-07,White Board,Mark,7,40,1%
+2025-02-28,Diary,Laura,9,16,5%
+2025-02-03,Thermo Probe T12,John,11,230,2%
+2025-02-20,Projector,Laura,22,150,4%
+2025-02-06,Office Chair,Laura,15,230,11%
+2025-02-27,Projector,N. Abeysekara,6,150,3%
+2025-02-21,Projector,Bob,23,150,8%
+2025-02-02,Diary,Mark,7,16,8%
+2025-02-06,Precision Loadcell L7,Mark,22,230,4%
+2025-02-03,Printer,Laura,5,80,9%
+2025-02-16,Printer,Laura,10,80,11%
+2025-02-08,White Board,John,18,40,6%
+2025-02-02,Printer,Stacey,11,80,1%
+2025-02-17,White Board,H. Gunaratne,22,40,1%
+2025-02-09,Printer,Stacey,17,80,5%
+2025-02-12,Office Chair,Mark,14,230,5%
+2025-02-03,White Board,Bob,21,40,1%
+2025-02-11,Diary,John,21,16,9%
+2025-02-01,White Board,Bob,4,40,9%
+2025-02-23,White Board,John,23,40,3%
+2025-02-13,Projector,Mark,23,150,11%
+2025-02-15,Diary,John,4,16,12%
+2025-02-26,White Board,Stacey,7,40,11%
+2025-02-05,Diary,Mark,4,16,7%
+2025-02-21,Office Chair,Bob,2,230,8%
+2025-02-17,Printer,Stacey,22,80,3%
+2025-02-25,White Board,Mark,18,40,8%
+2025-02-23,Printer,N. Abeysekara,20,80,7%
+2025-02-24,Office Chair,John,7,230,2%
+2025-02-25,Smart Sensor X90,John,18,16,11%
+2025-02-06,Projector,John,7,150,2%
+2025-02-28,White Board,Bob,11,40,5%
+2025-02-21,Projector,Mark,20,150,9%
+2025-02-22,White Board,Bob,16,40,9%
+2025-02-11,Diary,Laura,14,16,1%
+2025-02-18,Office Chair,Laura,6,230,5%
+2025-02-04,Precision Loadcell L7,Stacey,4,40,5%
+2025-02-03,Diary,Stacey,22,16,3%
+2025-02-13,Office Chair,Stacey,7,230,6%
+2025-02-23,Printer,Laura,16,80,4%
+2025-02-09,White Board,N. Abeysekara,15,40,2%
+2025-02-21,Diary,Bob,17,16,8%
+2025-02-06,Smart Sensor X90,Bob,14,16,6%
+2025-02-26,White Board,Bob,16,40,9%
+2025-02-28,Printer,Stacey,15,80,8%
+2025-02-12,Diary,Bob,17,16,8%
+2025-02-02,White Board,Stacey,23,40,6%
+2025-02-03,Office Chair,Stacey,2,230,9%
+2025-02-03,White Board,Bob,23,40,5%
+2025-02-28,Diary,Stacey,22,16,3%
+2025-02-12,Office Chair,Stacey,8,230,1%
+2025-02-15,Office Chair,Stacey,2,230,9%
+2025-02-09,Printer,Stacey,21,80,5%
+2025-02-23,White Board,Bob,17,40,2%
+2025-02-08,Office Chair,Mark,15,230,9%
+2025-02-11,Printer,John,7,80,2%
+2025-02-16,Projector,Laura,18,150,6%
+2025-02-26,Projector,John,7,150,2%
+2025-02-27,Printer,Stacey,15,80,8%
+2025-02-25,Printer,Mark,2,80,7%
+2025-02-22,Printer,Stacey,4,80,11%
+2025-02-04,Diary,John,21,16,9%
+2025-02-28,White Board,John,9,40,1%
+2025-02-01,White Board,Bob,20,40,7%
+2025-02-24,Printer,H. Gunaratne,12,80,4%
+2025-02-07,White Board,Bob,16,40,11%
+2025-02-02,Printer,Stacey,11,80,1%
+2025-02-24,Projector,Bob,7,150,2%
+2025-02-28,Diary,Stacey,22,16,3%
+2025-02-05,Projector,Bob,18,150,12%
+2025-02-07,Office Chair,Stacey,23,230,6%
+2025-02-04,Diary,Laura,11,16,4%
+2025-02-05,Precision Loadcell L7,Stacey,18,16,4%
+2025-02-24,White Board,Mark,4,40,6%
+2025-02-01,Thermo Probe T12,John,20,80,1%
+2025-02-01,Diary,Laura,6,16,6%
+2025-02-15,Projector,N. Abeysekara,15,150,7%
+2025-02-20,Diary,Bob,15,16,1%
+2025-02-19,Diary,John,21,16,9%
+2025-02-10,Diary,John,22,16,6%
+2025-02-28,Office Chair,Bob,13,230,6%
+2025-02-18,Printer,Mark,14,80,11%
+2025-02-28,Office Chair,R. Dissanayake,15,230,5%
+2025-02-03,Smart Sensor X90,Bob,16,80,9%
+2025-02-11,Printer,Mark,2,80,4%
+2025-02-15,Projector,John,11,150,5%
+2025-02-27,Projector,Laura,22,150,4%
+2025-02-11,Printer,Mark,5,80,4%
+2025-02-17,Printer,Stacey,11,80,1%
+2025-02-17,Projector,Laura,22,150,4%
+2025-02-06,White Board,Bob,20,40,5%
+2025-02-05,White Board,Mark,15,40,4%
+2025-02-08,Projector,Stacey,15,150,8%
+2025-02-02,Office Chair,Stacey,7,230,6%
+2025-02-16,White Board,Mark,18,40,8%
+2025-02-20,White Board,Mark,19,40,10%
+2025-02-24,Printer,Bob,22,80,9%
+2025-02-12,White Board,Mark,4,40,6%
+2025-02-06,White Board,Bob,18,40,6%
+2025-02-01,Diary,Mark,7,16,8%
+2025-02-04,Printer,Stacey,7,80,7%
+2025-02-17,Office Chair,Laura,10,230,2%
+2025-02-13,White Board,Mark,23,40,6%
+2025-02-18,Printer,Laura,10,80,11%
+2025-02-05,IoT Gateway G3,R. Dissanayake,3,230,1%
+2025-02-24,Office Chair,John,11,230,2%
+2025-02-24,Thermo Probe T12,John,20,150,4%
+2025-02-27,Printer,John,17,80,9%
+2025-02-03,White Board,Bob,16,40,9%
+2025-02-11,Projector,Stacey,15,150,8%
+2025-02-13,Office Chair,John,3,230,11%
+2025-02-04,Printer,Bob,6,80,9%
+2025-02-26,White Board,Bob,7,40,4%
+2025-02-27,Diary,Laura,6,16,6%
+2025-02-14,Office Chair,Laura,2,230,9%
+2025-02-22,IoT Gateway G3,John,20,80,1%
+2025-02-11,Diary,John,7,16,2%
+2025-02-27,White Board,John,5,40,6%
+2025-02-10,Printer,John,20,80,1%
+2025-02-19,Office Chair,H. Gunaratne,8,230,5%
+2025-02-18,Diary,R. Dissanayake,15,16,2%
+2025-02-06,Thermo Probe T12,Stacey,7,230,6%
+2025-02-27,Diary,Mark,7,16,8%
+2025-02-15,Diary,Mark,7,16,8%
+2025-02-21,White Board,Mark,4,40,12%
+2025-02-10,Printer,Mark,21,80,4%
+2025-02-05,White Board,N. Abeysekara,18,40,6%
+2025-02-26,Projector,Laura,11,150,5%
+2025-02-05,Office Chair,John,16,230,7%
+2025-02-10,Printer,John,20,80,1%
+2025-02-28,Precision Loadcell L7,John,20,16,11%
+2025-02-05,Projector,Mark,13,150,2%
+2025-02-03,Office Chair,Bob,21,230,5%
+2025-02-23,Printer,Laura,10,80,8%
+2025-02-06,Office Chair,Bob,21,230,5%
+2025-02-04,Smart Sensor X90,Laura,6,230,5%
+2025-02-18,Diary,Mark,20,16,6%
+2025-02-28,White Board,Bob,16,40,9%
+2025-02-09,Diary,R. Dissanayake,6,16,1%
+2025-02-17,Thermo Probe T12,Stacey,18,40,6%
+2025-02-13,Diary,Laura,6,16,7%
+2025-02-27,White Board,Laura,13,40,2%
+2025-02-15,Office Chair,Laura,6,230,5%
+2025-02-20,Diary,Stacey,7,16,8%
+2025-02-17,Diary,Mark,20,16,6%
+2025-02-13,Office Chair,Bob,21,230,5%
+2025-02-16,Printer,Bob,16,80,5%
+2025-02-22,Printer,H. Gunaratne,14,80,6%
+2025-02-04,Printer,Mark,5,80,7%
+2025-02-05,Printer,Stacey,7,80,7%
+2025-02-05,White Board,Laura,2,40,2%
+2025-02-09,Printer,John,20,80,1%
+2025-02-17,Printer,Bob,13,80,5%
+2025-02-13,Diary,Stacey,14,16,12%
+2025-02-02,Precision Loadcell L7,Bob,17,16,8%
+2025-02-13,Smart Sensor X90,Bob,10,80,6%
+2025-02-22,Printer,H. Gunaratne,16,80,4%
+2025-02-21,Printer,Mark,2,80,4%
+2025-02-27,Smart Sensor X90,N. Abeysekara,20,230,4%
+2025-02-23,Printer,Stacey,17,80,5%
+2025-02-19,White Board,H. Gunaratne,2,40,3%
+2025-02-03,Projector,John,4,150,10%
+2025-02-10,White Board,John,18,40,6%
+2025-02-02,Thermo Probe T12,Mark,19,230,11%
+2025-02-13,White Board,Bob,23,40,5%
+2025-02-19,Diary,Bob,13,16,7%
+2025-02-26,Office Chair,Mark,19,230,11%
+2025-02-17,White Board,R. Dissanayake,20,40,5%
+2025-02-21,Diary,John,7,16,2%
+2025-02-14,Projector,John,17,150,12%
+2025-02-12,White Board,H. Gunaratne,20,40,1%
+2025-02-21,Printer,N. Abeysekara,22,80,10%
+2025-02-12,Printer,Laura,6,80,9%
+2025-02-11,Projector,H. Gunaratne,11,150,5%
+2025-02-07,Smart Sensor X90,Mark,15,40,4%
+2025-02-04,Projector,Stacey,3,150,1%
+2025-02-19,White Board,Mark,15,40,2%
+2025-02-01,Office Chair,Stacey,16,230,11%
+2025-02-28,Printer,Laura,6,80,9%
+2025-02-24,Diary,Stacey,10,16,1%
+2025-02-03,Printer,Laura,8,80,2%
+2025-02-13,Printer,Stacey,21,80,5%
+2025-02-15,Printer,Laura,10,80,11%
+2025-02-02,Office Chair,John,5,230,10%
+2025-02-11,Thermo Probe T12,Stacey,7,40,7%
+2025-02-04,Diary,Stacey,7,16,8%
+2025-02-19,Printer,John,16,80,3%
+2025-02-17,White Board,Laura,11,40,5%
+2025-02-03,Projector,Mark,15,150,2%
+2025-02-28,Diary,R. Dissanayake,7,16,8%
+2025-02-18,Diary,Mark,4,16,7%
+2025-02-08,Office Chair,John,15,230,5%
+2025-02-22,White Board,Bob,23,40,4%
+2025-02-25,White Board,N. Abeysekara,11,40,9%
+2025-02-24,Smart Sensor X90,R. Dissanayake,9,40,1%
+2025-02-26,IoT Gateway G3,Stacey,10,80,10%
+2025-02-19,Diary,Laura,17,16,5%
+2025-02-05,Precision Loadcell L7,Stacey,16,80,5%
+2025-02-07,White Board,Laura,18,40,3%
+2025-02-21,White Board,Laura,2,40,2%
+2025-02-08,Projector,Stacey,6,150,3%
+2025-02-28,Printer,Bob,9,80,2%
+2025-02-05,Printer,Mark,17,80,3%
+2025-02-17,Office Chair,N. Abeysekara,5,230,12%
+2025-02-05,IoT Gateway G3,Laura,6,16,6%
+2025-02-04,White Board,Bob,20,40,3%
+2025-02-22,Office Chair,John,11,230,2%
+2025-02-19,Printer,H. Gunaratne,11,80,1%
+2025-02-27,Printer,Laura,16,80,2%
+2025-02-21,Printer,Stacey,2,80,8%
+2025-02-02,Thermo Probe T12,Bob,19,16,2%
+2025-02-11,White Board,Stacey,22,40,1%
+2025-02-22,Printer,Bob,22,80,11%
+2025-02-13,Diary,Bob,14,16,6%
+2025-02-15,IoT Gateway G3,John,18,16,11%
+2025-02-12,White Board,Bob,20,40,5%
+2025-02-22,Diary,Laura,12,16,11%
+2025-02-21,Projector,Laura,2,150,2%
+2025-02-22,Printer,Mark,14,80,11%
+2025-02-11,Thermo Probe T12,Laura,20,230,6%
+2025-02-07,Diary,Mark,22,16,4%
+2025-02-28,Office Chair,N. Abeysekara,13,230,6%
+2025-02-05,Projector,Laura,22,150,4%
+2025-02-17,Projector,N. Abeysekara,20,150,12%
+2025-02-24,Smart Sensor X90,Stacey,8,80,6%
+2025-02-20,Projector,Mark,16,150,5%
+2025-02-09,Diary,Laura,17,16,5%
+2025-02-14,Projector,Mark,20,150,9%
+2025-02-26,Diary,Bob,19,16,2%
+2025-02-12,Diary,Mark,4,16,9%
+2025-02-06,Projector,Mark,2,150,9%
+2025-02-17,Printer,John,7,80,2%
+2025-02-19,White Board,Stacey,11,40,9%
+2025-02-19,White Board,Laura,4,40,6%
+2025-02-26,White Board,John,19,40,4%
+2025-02-16,Printer,John,6,80,7%
+2025-02-12,Smart Sensor X90,Stacey,15,150,5%
+2025-02-12,Diary,Laura,11,16,4%
+2025-02-20,Printer,H. Gunaratne,21,80,4%
+2025-02-06,Projector,Bob,15,150,7%
+2025-02-23,Office Chair,Stacey,2,230,9%
+2025-02-26,Office Chair,Bob,2,230,8%
+2025-02-04,Printer,Bob,22,80,11%
+2025-02-06,Printer,Laura,7,80,5%
+2025-02-11,Printer,R. Dissanayake,17,80,7%
+2025-02-01,Diary,John,20,16,1%
+2025-02-24,Office Chair,Stacey,2,230,8%
+2025-02-23,Projector,Bob,7,150,2%
+2025-02-15,Printer,Laura,7,80,5%
+2025-02-27,White Board,John,23,40,3%
+2025-02-11,White Board,Laura,20,40,1%
+2025-02-25,White Board,Bob,7,40,5%
+2025-02-19,Printer,John,17,80,7%
+2025-02-18,Office Chair,Mark,19,230,11%
+2025-02-17,Thermo Probe T12,Bob,7,40,12%
+2025-02-19,White Board,Stacey,15,40,3%
+2025-02-21,Projector,Laura,18,150,6%
+2025-02-14,Projector,H. Gunaratne,6,150,3%
+2025-02-27,IoT Gateway G3,John,21,80,4%
+2025-02-18,Printer,Bob,22,80,11%
+2025-02-28,Office Chair,Bob,2,230,8%
+2025-02-19,Smart Sensor X90,Mark,14,80,11%
+2025-02-15,Printer,Stacey,23,80,11%
+2025-02-15,Printer,N. Abeysekara,21,80,4%
+2025-02-04,Precision Loadcell L7,Mark,4,40,6%
+2025-02-07,White Board,Stacey,7,40,7%
+2025-02-13,Diary,Mark,21,16,2%
+2025-02-03,Printer,Stacey,14,80,5%
+2025-02-16,White Board,John,23,40,3%
+2025-02-09,Office Chair,H. Gunaratne,7,230,1%
+2025-02-08,Printer,John,8,80,9%
